@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs"
+  },
+  "dependencies": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "lucide-react": "0.523.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.3"
+  }
+}

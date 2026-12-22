@@ -1,0 +1,11 @@
+fastapi>=0.115,<1
+uvicorn>=0.30
+openai>=2,<3
+numpy>=1.26
+faiss-cpu>=1.9
+trafilatura>=2,<3
+aiohttp>=3.12,<4
+python-dotenv
+langchain-text-splitters>=0.3,<2
+pytest==9.0.3
+httpx
